@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Combos | Fry Corner</title>
+<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><a class="logo" href="index.html">Fry Corner</a><nav><a href="index.html">Home</a><a href="about.html">About</a><a href="menu.html">Menu</a><a href="combos.html" aria-current=page>Combos</a><a href="drinks.html">Drinks</a><a href="contact.html">Contact</a></nav></header>
+<main>
+<h1>Combo tubs</h1>
+<p>Three flavours in one tub for ₹200.</p>
+<div class="platter"><figure><img src="images/board-peri.jpg" alt="Peri Peri fries"><figcaption>Peri Peri</figcaption></figure><figure><img src="images/board-loaded.jpg" alt="Loaded Party fries"><figcaption>Loaded Party</figcaption></figure><figure><img src="images/board-garlic.jpg" alt="Garlic Parmesan fries"><figcaption>Garlic Parmesan</figcaption></figure></div>
+<div class="grid"><div class="card combo"><div class="trio"><img src="images/peri-peri.jpg" alt="Peri Peri"><img src="images/masala-desi-chatpata.jpg" alt="Masala (Desi Chatpata)"><img src="images/cajun.jpg" alt="Cajun"></div><h3>Desi Fire</h3><p>Peri Peri, Masala (Desi Chatpata), Cajun</p><div class="with"><img src="images/virgin-mojito.svg" alt=""><span>with Virgin Mojito</span></div><strong>₹250</strong> <button class="btn" data-drink="Virgin Mojito" data-combo="Peri Peri|Masala (Desi Chatpata)|Cajun">Choose</button></div><div class="card combo"><div class="trio"><img src="images/cheese-sauce.jpg" alt="Cheese Sauce"><img src="images/chili-cheese.jpg" alt="Chili Cheese"><img src="images/garlic-parmesan.jpg" alt="Garlic Parmesan"></div><h3>Cheese Lover</h3><p>Cheese Sauce, Chili Cheese, Garlic Parmesan</p><div class="with"><img src="images/cola.svg" alt=""><span>with Cola</span></div><strong>₹250</strong> <button class="btn" data-drink="Cola" data-combo="Cheese Sauce|Chili Cheese|Garlic Parmesan">Choose</button></div><div class="card combo"><div class="trio"><img src="images/loaded-party-fries.jpg" alt="Loaded Party Fries"><img src="images/animal-style.jpg" alt="Animal-Style"><img src="images/smoky-bbq-ranch.jpg" alt="Smoky BBQ &amp; Ranch"></div><h3>Party Mix</h3><p>Loaded Party Fries, Animal-Style, Smoky BBQ &amp; Ranch</p><div class="with"><img src="images/blue-lagoon.svg" alt=""><span>with Blue Lagoon</span></div><strong>₹250</strong> <button class="btn" data-drink="Blue Lagoon" data-combo="Loaded Party Fries|Animal-Style|Smoky BBQ &amp; Ranch">Choose</button></div></div>
+<h2 id="build">Make your own</h2>
+<div class="chips"><label><input type="checkbox" value="Classic Salt &amp; Pepper"><span>Classic Salt &amp; Pepper</span></label><label><input type="checkbox" value="Peri Peri"><span>Peri Peri</span></label><label><input type="checkbox" value="Masala (Desi Chatpata)"><span>Masala (Desi Chatpata)</span></label><label><input type="checkbox" value="Garlic Parmesan"><span>Garlic Parmesan</span></label><label><input type="checkbox" value="Truffle Parmesan"><span>Truffle Parmesan</span></label><label><input type="checkbox" value="Cajun"><span>Cajun</span></label><label><input type="checkbox" value="Salt &amp; Vinegar"><span>Salt &amp; Vinegar</span></label><label><input type="checkbox" value="Herb &amp; Lemon"><span>Herb &amp; Lemon</span></label><label><input type="checkbox" value="Cheese Sauce"><span>Cheese Sauce</span></label><label><input type="checkbox" value="Chili Cheese"><span>Chili Cheese</span></label><label><input type="checkbox" value="Loaded Party Fries"><span>Loaded Party Fries</span></label><label><input type="checkbox" value="Animal-Style"><span>Animal-Style</span></label><label><input type="checkbox" value="Poutine"><span>Poutine</span></label><label><input type="checkbox" value="Korean Spicy"><span>Korean Spicy</span></label><label><input type="checkbox" value="Smoky BBQ &amp; Ranch"><span>Smoky BBQ &amp; Ranch</span></label></div>
+<p id="count" aria-live="polite"></p>
+<div class="addon"><label>Add a drink<select id="cdrink"><option value="">No drink</option><option>Virgin Mojito</option><option>Watermelon Mojito</option><option>Blue Lagoon</option><option>Strawberry Cooler</option><option>Cola</option><option>Lemon Soda</option><option>Orange Fizz</option></select></label><label>Drink size<select id="csize"><option value="40">Small ₹40</option><option value="50" selected>Medium ₹50</option><option value="70">Large ₹70</option></select></label></div>
+<a class="btn" id="combo-order" target="_blank" rel="noopener"></a>
+</main>
+<footer>Fry Corner. Fresh fries, 15 flavours.</footer>
+<script src="script.js"></script>
+</body>
+</html>
